@@ -1,1 +1,0 @@
-"""Planck quadrupole-octupole alignment analysis package."""
