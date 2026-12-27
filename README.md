@@ -3,6 +3,7 @@
 Code accompanying the paper *"Topological Quantization of the Defect
 Spectrum on the Manifold"*. It reproduces the quadrupole–octupole
 alignment angle (~20.6–20.7°) from the Planck 2018 SMICA CMB map.
+https://doi.org/10.5281/zenodo.25689545
 
 ## Quick start
 
